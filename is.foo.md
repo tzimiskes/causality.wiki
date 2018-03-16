@@ -1,5 +1,9 @@
 ## is.cgraph
 
-##is.cyclic
+## is.cyclic
 
 ## is.dag
+
+## is.pdag
+
+## is.pattern
