@@ -106,4 +106,4 @@ This kind of abstraction is useful if we ever change the names; we won't have to
 *  Pearl J. Causality. Cambridge university press; 2009.
 * Spirtes P, Glymour CN, Scheines R. Causation, prediction, and search. MIT press; 2000.
 ## See also
-[[foo|is. functions#is.pag]]
+[[is. functions|is.-functions#]]
