@@ -84,7 +84,7 @@ is.nonlatent == TRUE
 is.cyclic == FALSE 
 ```
 ## causality-pag
-There isn't really support for latent variable models,yet but the class exists
+There isn't really support for latent variable models, yet but the class exists
 
 ```R
 is.cgraph() == TRUE
