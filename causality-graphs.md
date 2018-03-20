@@ -1,6 +1,6 @@
 # The core structure of the causality package: causality-graph
 
-The core structure of the `causality` package is "causality-graph". This page explains some of the mathematical background on causal graphs, and then defines the "causality-graph" representation of causal graphs, as well as related (sub)structures.
+The core structure of the `causality` package is "causality-graph", or cgraph for short. This page explains some of the mathematical background on causal graphs, and then defines the "causality-graph" representation of causal graphs, as well as related (sub)structures.
 
 
 ## Some mathematical background
@@ -52,6 +52,35 @@ The extra fun wrinkle is that there is not a way to represent this ambiguity in 
 You might be thinking, "That's annoying why did you pick a data structure that forces you to do these checks?"
 Great question! I strongly suspect that ultimately storing the data in this way will result in the fastest algorithms, and I would like to reiterate that this is more annoying on the C level, as opposed to the R. There R (lol) advantages to high level programming languages, after all.
 
+An R object, `graph`, with the attribute causality-graph is guaranties the following result
+```R
+is.cgraph(graph) == TRUE
+is_valid_cgraph(graph) == TRUE
+```
+Strictly speaking, if a user labels something a causality-graph, `is_valid_cgraph` might not return true, if this library labels something a causality-graph, it is.
+
+## causality-dag
+A causality-dag is a causality-graph that is directed and is acyclic. That is, the following functions are are guarantied to have the following results
+```R
+is.cgraph() == TRUE
+is_valid_cgraph(graph) == TRUE
+is.directed == TRUE
+is.cyclic == FALSE 
+```
+## causality-pattern
+## causality-pdag
+## causality-pag
+
+
+## Internal class names
+If you read the code, and see something like below, note that behind the scenes class labels are contained in contained `cgraph.R` 
+```R
+.CGRAPH_CLASS  <- c(                     "causality-graph")
+.DAG_CLASS     <- c("causality-dag"    , "causality-graph")
+.PDAG_CLASS    <- c("causality-pdag"   , "causality-graph")
+.PATTERN_CLASS <- c("causality-pattern", "causality-graph")
+```
+This kind of abstraction is useful if we ever change the names; we won't have to run around `crtl+f` ing everywhere.
 ## References:
 *  Pearl J. Causality. Cambridge university press; 2009.
 * Spirtes P, Glymour CN, Scheines R. Causation, prediction, and search. MIT press; 2000.
