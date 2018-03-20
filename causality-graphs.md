@@ -47,7 +47,7 @@ Technically, `adjacencies` is redundant and primarily exists because the genesis
 
 The valid edge types in 'edges' are the union of edge types in NLCM/LCMs described the the section above.
 A fun wrinkle in the way causality-graphs represent edges is that the the edges `(X1, X2, ---)` and `(X1, X2, o-o)` are ambiguous. `(X1, X2, ---) = (X2, X1, ---)`,  and `(X1, X2, o-o) = (X2, X1, o-o).`
-The extra fun wrinkle is that there is not a way to represent this ambiguity in memory in the current data structure (a matrix). This is a source of many bugs, and when writing code that makes of causality-graphs it is **important** to think about this wrinkle, particularly on the C level.
+The extra fun wrinkle is that there is not a way to represent this ambiguity in memory in the current data structure (a matrix). This is a source of many bugs, and when writing code that makes of causality-graphs it is **important to think about this** wrinkle, particularly on the C level.
 
 You might be thinking, "That's annoying why did you pick a data structure that forces you to do these checks?"
 Great question! I strongly suspect that ultimately storing the data in this way will result in the fastest algorithms, and I would like to reiterate that this is more annoying on the C level, as opposed to the R. There R (lol) advantages to high level programming languages, after all.
