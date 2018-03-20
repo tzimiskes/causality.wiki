@@ -65,11 +65,32 @@ A causality-dag is a causality-graph that is directed and is acyclic. That is, t
 is.cgraph() == TRUE
 is_valid_cgraph(graph) == TRUE
 is.directed == TRUE
+is.nonlatent == TRUE
+is.latent == TRUE 
 is.cyclic == FALSE 
 ```
 ## causality-pattern
+```R
+is.cgraph() == TRUE
+is_valid_cgraph(graph) == TRUE
+is.nonlatent == TRUE
+is.cyclic == FALSE 
+```
 ## causality-pdag
+```R
+is.cgraph() == TRUE
+is_valid_cgraph(graph) == TRUE
+is.nonlatent == TRUE
+is.cyclic == FALSE 
+```
 ## causality-pag
+There isn't really support for latent variable models,yet but the class exists
+
+```R
+is.cgraph() == TRUE
+is_valid_cgraph(graph) == TRUE
+is.latent == TRUE
+```
 
 
 ## Internal class names
@@ -84,3 +105,5 @@ This kind of abstraction is useful if we ever change the names; we won't have to
 ## References:
 *  Pearl J. Causality. Cambridge university press; 2009.
 * Spirtes P, Glymour CN, Scheines R. Causation, prediction, and search. MIT press; 2000.
+## See also
+[[foo|is. functions#is.pag]]
