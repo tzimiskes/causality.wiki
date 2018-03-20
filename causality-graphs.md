@@ -20,7 +20,7 @@ Causal graphs are simple graphs, as self loops like `Cancer --> Cancer` are some
 
 Now one can use directed simple graphs as a causal model, but researchers in causal graphical models discovered that purely directed graphs are not sufficient due to the idea of "statistical indistinguishable" graphs. 
 
-In short, recall the trite adage that "correlation does not imply causation." A completely directed causal model does not allow for this fact of life to be represented. This also ignores the latent (also known as hidden, exogenous, unknown etc) could play in confounding the relationships between non-latent variables in the causal model. Hence, a richer set of edge types is needed to be able to represent causal graphs effectively. The various edge types for latent/nonlatent models are listed below:
+In short, recall the trite adage that "correlation does not imply causation." A completely directed causal model does not allow for this fact of life to be represented. This also ignores the role latents (also known as hidden, exogenous, unknown etc) could play in confounding the relationships between non-latent variables in the causal model. Hence, a richer set of edge types is needed to be able to represent causal graphs effectively. The various edge types for latent/nonlatent models are listed below:
 
 ### Nonlatent Causal Model Edge Types
 * `-->`
