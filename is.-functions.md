@@ -10,9 +10,9 @@ Checks to following things:
 Returns true if the only edge type in `cgraph` is `-->`. Else, return false.
 
 ## is.nonlatent(cgraph)
-Returns true if `cgraph` only contains [[nonlatent edge types|causality-graphs#]]. Else, return false.
+Returns true if `cgraph` only contains [[nonlatent edge types|causality-graphs#nonlatent-causal-model-edge-types]]. Else, return false.
 ## is.latent(cgraph)
-Returns true `cgraph` if only contains [[latent edge types|causality-graphs#]]. Else, return false.
+Returns true `cgraph` if only contains [[latent edge types|causality-graphs#latent-causal-model-edge-types]]. Else, return false.
 ## is.cyclic(cgraph)
 Returns true if `cgraph` is cyclic. Currently, this function is bugged. Only applicable to nonlatent models.
 ## is.dag(cgraph)
