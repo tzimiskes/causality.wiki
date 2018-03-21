@@ -100,7 +100,7 @@ If you read the code, and see something like below, note that behind the scenes 
 .DAG_CLASS     <- c("causality-dag"    , "causality-graph")
 .PDAG_CLASS    <- c("causality-pdag"   , "causality-graph")
 .PATTERN_CLASS <- c("causality-pattern", "causality-graph")
-.PAG_CLASS    <- c("causality-pag"     , "causality-graph")
+.PAG_CLASS     <- c("causality-pag"    , "causality-graph")
 ```
 This kind of abstraction is useful if we ever change the names; we won't have to run around `crtl+f` ing everywhere.
 ## References:
