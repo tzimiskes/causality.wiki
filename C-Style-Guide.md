@@ -110,16 +110,15 @@ Don't waste vertical white space.
 
 On this, I am conflicted.
 
-```
+```c
 int *x;
-
 ```
 is preferred, as it follows the C principle that "declaration should reflect usage." (Obviously, This is sort of a failure, especially when it comes to function pointers).
 On the other hand,
 ```c
 int * x;
 ```
-more clearly conveys that the type of `x` is a pointer to an integer, in my opinion. The reason I prefer `int *x` is that it saves a bit of whitespace and looks a bit cleaner to me. Perhaps I will change my opinion again.
+more clearly conveys that the type of `x` is a pointer to an integer, in my opinion. The reason I prefer `*x` is that it saves a bit of whitespace and looks a bit cleaner to me. Perhaps I will change my opinion again.
  
 ## Declaration and Assignment.
 
